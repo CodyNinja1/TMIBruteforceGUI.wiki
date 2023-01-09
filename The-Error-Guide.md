@@ -4,7 +4,7 @@ If an error you are getting isn't on here, please open an issue
 
 ## Errors related to PIP
 
-If you are getting an error related to pip while trying to install the requirements (through requirements.txt), try installing it through `py -m pip install -r requirements.txt` instead of `pip install -r requirements.txt`
+If you are getting an error related to pip while trying to install the requirements (through requirements.txt), try installing it through `python -m pip install -r requirements.txt` instead of `pip install -r requirements.txt`
 
 If that doesn't work, and there's an error related to GLFW, install the Visual C++ Build Tools: https://visualstudio.microsoft.com/visual-cpp-build-tools/
 
