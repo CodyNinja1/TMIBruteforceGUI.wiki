@@ -13,4 +13,5 @@ There shouldn't be any errors while running the script, please open an issue if 
 
 ## Script not connecting to TMI
 Try restarting your game, your TMI ID might be TMInterface1 (or higher) instead of TMInterface0
+
 If you don't want to restart your game, open the script like this in your command prompt/terminal: `python bf_gui.py script_id`, script_id is usually 1
