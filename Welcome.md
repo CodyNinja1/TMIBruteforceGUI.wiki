@@ -1,4 +1,5 @@
 # Welcome to TMIBruteforceGUI! 
+This Wiki is still a WIP
 
 This script has the most used custom scripts embedded into one program that allows you to change settings in the GUI! It also has some special conditions not normally in those scripts
 
