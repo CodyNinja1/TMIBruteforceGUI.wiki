@@ -6,7 +6,7 @@ First, install Python, either from the [Microsoft Store](https://apps.microsoft.
 
 ## Downloading the script
 
-After Python is done installing or you already have Python, press the big green `Code` button at the top this page, then click the `Download ZIP` option. 
+After Python is done installing or you already have Python, go to [the latest release](https://github.com/CodyNinja1/TMIBruteforceGUI/releases/latest) and download the the ZIP file
 
 Once the ZIP is downloaded, extract it into a folder.
 
@@ -18,7 +18,9 @@ After you've done that, open your Command Prompt/Terminal in the extracted folde
 
 After those are done installing you can open TMInterface.
 
-In that same Command Prompt/Terminal Process, type `python bf_gui.py` and hit enter. 
+In that same Command Prompt/Terminal Process, type `python bf_gui.py` and hit enter.
+
+You might get a popup telling you theres an update to install, press Ok, after a second or so there should be another popup saying that its done, again press Ok and open bf_gui.py using the above step again.
 
 Head on over to [Using TMIBruteforceGUI](Using-TMIBruteforceGUI) for more information on how to actually use the script
 
