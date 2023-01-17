@@ -9,7 +9,7 @@ If you are getting an error related to pip while trying to install the requireme
 If that doesn't work, and there's an error related to GLFW, install the Visual C++ Build Tools: https://visualstudio.microsoft.com/visual-cpp-build-tools/
 
 ## Script crashing or any script error
-There shouldn't be any errors while running the script, please open an issue if this occurs
+There shouldn't be any errors while running the script, please open an issue if this occurs and we'll try to fix it
 
 ## Script not connecting to TMI
 Try restarting your game, your TMI ID might be TMInterface1 (or higher) instead of TMInterface0
